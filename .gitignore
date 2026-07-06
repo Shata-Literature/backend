@@ -1,0 +1,19 @@
+# Sub-projects (independent repos)
+backend/
+web-holder/
+web-platform/
+app/
+
+# macOS
+.DS_Store
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.trae/
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
