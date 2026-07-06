@@ -1,0 +1,12 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Shata-Literature/backend.git
+[submodule "web-holder"]
+	path = web-holder
+	url = https://github.com/Shata-Literature/web-holder.git
+[submodule "web-platform"]
+	path = web-platform
+	url = https://github.com/Shata-Literature/web-platform.git
+[submodule "app"]
+	path = app
+	url = https://github.com/Shata-Literature/app.git

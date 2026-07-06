@@ -1,9 +1,3 @@
-# Sub-projects (independent repos)
-backend/
-web-holder/
-web-platform/
-app/
-
 # macOS
 .DS_Store
 ._*
